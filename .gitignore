@@ -1,0 +1,12 @@
+
+---
+
+# 🚫 2. `.gitignore`
+
+Create `.gitignore`:
+
+```gitignore
+node_modules
+dist
+coverage
+*.log
